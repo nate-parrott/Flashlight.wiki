@@ -8,3 +8,4 @@ Here'a few links to other plugins for Flashlight
 * https://github.com/suer/flashlight-redmine-plugin
 * https://github.com/thenewhobbyist/thingiverse-flashlight-plugin
 * https://github.com/suer/flashlight-confluence-plugin
+* https://github.com/LaurentFough/Flashlight-Plugins
