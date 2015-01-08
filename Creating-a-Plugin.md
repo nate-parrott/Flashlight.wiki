@@ -6,6 +6,8 @@ If you're writing a simple plugin like search, you may instead want to try copyi
 
 [Flashlight Tool](http://flashlighttool.42pag.es/) is a tool for testing and debugging Flashlight plugins. It's not perfect, but it's the best way to debug your Python or Javascript.
 
+**What makes a plugin**
+
 A plugin needs a couple things, which we'll explain below:
 
  - a .bundle file
