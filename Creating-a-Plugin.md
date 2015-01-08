@@ -1,5 +1,3 @@
-# Creating a Plugin
-
 This document is a simple walkthrough for creating a plugin. We'll create a simple _say_ plugin, which wraps the OS X command-line `say` command to speak whatever text the system gives us.
 
 If you're writing a simple plugin like search, you may instead want to try copying and modifying an existing plugin like _websearch_.
