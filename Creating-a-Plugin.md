@@ -2,6 +2,10 @@ This document is a simple walkthrough for creating a plugin. We'll create a simp
 
 If you're writing a simple plugin like search, you may instead want to try copying and modifying an existing plugin like _websearch_.
 
+**Download the tool**
+
+[Flashlight Tool](http://flashlighttool.42pag.es/) is a tool for testing and debugging Flashlight plugins. It's not perfect, but it's the best way to debug your Python or Javascript.
+
 A plugin needs a couple things, which we'll explain below:
 
  - a .bundle file
