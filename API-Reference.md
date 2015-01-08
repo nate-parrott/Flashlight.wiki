@@ -11,9 +11,10 @@
 **Method: `results(parsed, original_query)`**
 
 `parsed`: `{String: String}` dictionary mapping tagged sections of the query (extracted using the examples in `examples.txt`), to the text they contain.
+
 `original_query`: `string`
 
-Return value:
+*Return value*:
 A json dictionary containing any of the following keys:
 
 - `title`: result title in Spotlight
