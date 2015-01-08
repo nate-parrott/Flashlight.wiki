@@ -8,7 +8,7 @@
 
 # `plugin.py` Interface
 
-**Method: `results(parsed, original_query)` **
+**Method: `results(parsed, original_query)`**
 
 `parsed`: `{String: String}` dictionary mapping tagged sections of the query (extracted using the examples in `examples.txt`), to the text they contain.
 `original_query`: `string`
