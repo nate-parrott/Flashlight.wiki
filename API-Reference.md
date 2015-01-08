@@ -1,5 +1,6 @@
 # Supported `info.json` Keys
 
+- `name` This **must** be the same as the name of your plugin bundle (minus the `.bundle` extension)
 - `displayName`
 - `description`
 - `examples` (array of strings)
