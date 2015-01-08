@@ -1,6 +1,3 @@
-# Internationalization
-
-
 ## Translating Flashlight.app
 
 `Flashlight.app` is currently translated into English, German, Spanish, Dutch, Chinese, French, Portuguese, Japanese, Italian, Turkish, Korean and Russian. If you're fluent in another language, it'd be awesome if you could translate it.
