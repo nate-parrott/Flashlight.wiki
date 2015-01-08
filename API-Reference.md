@@ -1,4 +1,4 @@
-## Supported `info.json` Keys
+# Supported `info.json` Keys
 
 - `displayName`
 - `description`
@@ -6,7 +6,7 @@
 - `categories` (array of categories. See the app for category names. Category names should have their first-letter capitalized, exactly how they appear in the English version of the app.)
 - `description_fr`, `displayName_zh`, `examples_de`, etc — append country codes to keys (in addition to their english versions, which should _not_ have `en` appended). See [Internationalization](Internationalization)
 
-## `plugin.py` Interface
+# `plugin.py` Interface
 
 **Method: `results(parsed, original_query)` **
 
@@ -29,7 +29,7 @@ A json dictionary containing any of the following keys:
 
 Called with all arguments from `run_args`. This process has about ~20 seconds to run before being killed; spawn a new process for long-running work.
 
-**Javascript API**
+# Javascript API
 
 When you return HTML and Javascript from your `results` function, it has available to it a special Javascript object called `flashlight`. It's got a single method:
 `bash(script)`: executes a string as a bash script, and returns the `stdout` result to Javascript. **Only available for local HTML, not remote sites.**
