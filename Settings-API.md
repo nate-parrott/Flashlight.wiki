@@ -15,7 +15,7 @@ If your plugin is completely useless before the user has changed their settings,
 You can also add a link to the settings screen inside your plugin's webview. Just add a link that looks like this to your html: `flashlight://plugin/<plugin name here>/preferences`. (This also works outside Flashlight.)
 
 ## `options.json`
-The `options.json` structure is pretty simple. It's probably easiest to look at an example:
+It's probably easiest to look at an example:
 
 ```
 {
