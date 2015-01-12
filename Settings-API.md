@@ -4,7 +4,7 @@ The Settings API gives your plugin a settings screen. Your settings screen can i
 
 The options on your settings screen are stored in an `options.json` file inside your plugin bundle. The actual values the user has chosen are written to the `preferences.json` file. You can include a default `preferences.json` file with your plugin to specify defaults.
 
-**For an example of a plugin with settings**, see the "Say Something with Settings" example plugin.
+**For an example of a plugin with settings**, see the [Say Something with Settings](https://github.com/nate-parrott/Flashlight/tree/master/Example%20Plugins/Say%20Plugin%20with%20Settings/say-with-settings.bundle) example plugin.
 
 ## Reaching the settings screen
 
@@ -100,5 +100,4 @@ Since `preferences.json` is inside your plugin bundle, it's straightforward to r
 import json
 settings = json.load(open('preferences.json'))
 ```
-
 
