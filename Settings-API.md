@@ -1,8 +1,10 @@
 The Settings API gives your plugin a settings screen. Your settings screen can include text fields, checkboxes, dropdowns and tables, and are translated into a JSON file your plugin can read.
 
+![The settings screen for the Say Something with Settings example plugin.](https://s3.amazonaws.com/easyaf/uploads/82e40e60-7e66-46c8-aceb-d78ac531d755/Screen_Shot_2015-01-11_at_9.15.45_PM.png)
+
 The options on your settings screen are stored in an `options.json` file inside your plugin bundle. The actual values the user has chosen are written to the `preferences.json` file. You can include a default `preferences.json` file with your plugin to specify defaults.
 
-**For an example of a plugin with settings**, see the "Say with Settings" example plugin.
+**For an example of a plugin with settings**, see the "Say Something with Settings" example plugin.
 
 ## Reaching the settings screen
 
