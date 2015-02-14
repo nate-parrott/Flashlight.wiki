@@ -35,6 +35,8 @@ The first thing we need is an `info.json` file. Here's what to put in it:
 }
 ```
 
+(Remember to remove the inline comments, or else the JSON won't validate and the plugin will show up blank.)
+
 Once that's there, you should be able to open up the Flashlight _Installed_ list and see your plugin. It doesn't do anything yet.
 
 ## examples.txt
