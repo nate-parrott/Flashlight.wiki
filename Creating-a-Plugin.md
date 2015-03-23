@@ -10,7 +10,7 @@ If you're writing a plugin that's functionally similar to an existing plugin (li
 
 A plugin needs a couple things, which we'll explain below:
 
- - a .bundle file
+ - a .bundle directory, containing:
  - an info.json
  - an examples.txt
  - a plugin.py
