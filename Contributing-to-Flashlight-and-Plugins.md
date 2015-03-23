@@ -8,5 +8,5 @@ We generally encourage people to do development of Flashlight _plugins_ directly
 
 - [Fix an issue](https://github.com/nate-parrott/Flashlight/issues) (or create one! That's important too...)
 
-- Make a new plugins that [people want](http://ideaboardapp.appspot.com/flashlight-plugin-ideas)
+- Make a new plugin that [people want](http://ideaboardapp.appspot.com/flashlight-plugin-ideas)
 
