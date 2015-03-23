@@ -70,7 +70,7 @@ def results(fields, original_query):
     }
 ```        
 
-There. Now, if we type "speak hello spotlight" into Spotlight, we'll see the title our plugin returned.
+Now, if we type "speak hello spotlight" into Spotlight, we'll see the title our plugin returned.
 
 ## Detour: debugging
 
