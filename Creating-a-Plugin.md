@@ -89,6 +89,8 @@ def run(message):
 
 There. **Now our plugin should work.** Type "say hello" into Spotlight, hit enter, watch it go.
 
+**Note:** FlashlightTool automatically reloads plugin code pretty often, but Flashlight itself is very conservative about reloading. If things aren't working, try restarting Flashlight by toggling _Enable Spotlight Plugins_ in the Flashlight window.
+
 ## Showing HTML inline in Spotlight
 
 Many plugins, like Weather and Google, return HTML and JavaScript to show content inline in the Spotlight window. You can do this by returning an HTML string from your `results` function:
