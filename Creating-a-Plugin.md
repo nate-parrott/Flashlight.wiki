@@ -74,7 +74,7 @@ Now, if we type "speak hello spotlight" into Spotlight, we'll see the title our 
 
 ## Detour: debugging
 
-Sometimes, your Python script might crash. That's okay. You can view `plugin.py` crashes in `console.app` — just expand logs that say "Querying Flashlight plugins".
+Sometimes, your Python script might crash. That's okay. If you're using `FlashlightTool`, you'll see error messages in the "errors" panel. If you want to debug your Javascript or HTML, right-click your web content and _Inspect Element_.
 
 ## Running the plugin
 Of course, the plugin doesn't actually _do_ anything yet — ideally, we want it to speak something out loud when we hit Enter. That's easy. Just add a function `run` to `plugin.py`.
