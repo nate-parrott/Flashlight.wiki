@@ -37,3 +37,6 @@ When you return HTML and Javascript from your `results` function, it has availab
 `bash(script)`: executes a string as a bash script, and returns the `stdout` result to Javascript. **Only available for local HTML, not remote sites.**
 _Note: in your local HTML, you can make cross-site `AJAX` requests. This is, again not available to remote pages running inside Spotlight._
 
+# Settings API
+
+Your plugin can show a settings screen for infrequently-changed settings and configuration. See [the Settings API docs](https://github.com/nate-parrott/Flashlight/wiki/Settings-API)
