@@ -53,7 +53,7 @@ please speak ~message(what's up) out loud
 
 As you can imagine, Flashlight will recognize phrases like _speak good morning out loud_ and pass _good morning_ on to our plugin.
 
-If you have more complex queries you want to process, you should [learn more about the parser and examples.txt](Parser.markdown).
+If you have more complex queries you want to process, you should [learn more about the parser and examples.txt](https://github.com/nate-parrott/Flashlight/wiki/Examples.txt-Reference).
 
 ## plugin.py
 
