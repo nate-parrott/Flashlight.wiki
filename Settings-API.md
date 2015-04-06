@@ -92,6 +92,8 @@ It's probably easiest to look at an example:
 }
 ```
 
+**You can (and should!) ship a `preferences.json` file containing your plugin's _default_ preferences.**
+
 ## Reading Settings
 
 Since `preferences.json` is inside your plugin bundle, it's straightforward to read:
@@ -100,4 +102,3 @@ Since `preferences.json` is inside your plugin bundle, it's straightforward to r
 import json
 settings = json.load(open('preferences.json'))
 ```
-
