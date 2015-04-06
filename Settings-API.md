@@ -74,6 +74,10 @@ It's probably easiest to look at an example:
 }
 ```
 
+Place this in your plugin's bundle, and Flashlight will render a settings screen that looks like this:
+
+![Screenshot of a plugin settings page](https://s3.amazonaws.com/easyaf/uploads/bb2789f8-4c6d-47da-8f2a-7499189a1ef5/Screen_Shot_2015-04-06_at_2.47.34_AM.png)
+
 ## `preferences.json`
 
 `preferences.json` is a dictionary that, for each option in `options.json`, maps its `key` property to the control's value. Again, let's look at an example: a `preferences.json` file that goes with the `options` above:
