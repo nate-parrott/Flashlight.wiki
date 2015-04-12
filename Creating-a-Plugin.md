@@ -141,4 +141,4 @@ If you're doing things like searching contacts or running Applescript, you shoul
 
 ## Submitting the plugin
 
-Once you've written a plugin, we'd love for you to submit it so others can download it from within Flashlight. Clone Flashlight, stick your `.bundle` in `PluginDirectories/1`, and submit a pull request.
+Once you've written a plugin, we'd love for you to submit it so others can download it from within Flashlight. Clone the Flashlight repository, stick your `.bundle` in `PluginDirectories/1`, and [submit a pull request](https://help.github.com/articles/using-pull-requests/).
