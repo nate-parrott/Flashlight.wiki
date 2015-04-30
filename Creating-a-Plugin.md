@@ -14,7 +14,7 @@ A plugin needs a couple things, which we'll explain below:
  - an `info.json`
  - an `examples.txt`
  - a `plugin.py`
- - an `Icon.png`
+ - an `Icon.png` (optional)
 
 ## Creating the bundle
 
