@@ -1,3 +1,5 @@
+_Looking for a step-by-step guide to creating plugins? [Look here](https://github.com/nate-parrott/Flashlight/wiki/Creating-a-Plugin)._
+
 # Supported `info.json` Keys
 
 - `name` This **must** be the same as the name of your plugin bundle (minus the `.bundle` extension)
