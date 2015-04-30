@@ -37,6 +37,12 @@ It's probably easiest to look at an example:
 			"type": "text"
 		},
 		{
+			"text": "Password:",
+			"key": "password",
+			"type": "text",
+			"password": true
+		},
+		{
 			"type": "hint",
 			"text": "The greeting is a bit of text that's always spoken before the rest of your message."
 		},
