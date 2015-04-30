@@ -14,6 +14,7 @@ A plugin needs a couple things, which we'll explain below:
  - an `info.json`
  - an `examples.txt`
  - a `plugin.py`
+ - an `Icon.png`
 
 ## Creating the bundle
 
@@ -130,6 +131,12 @@ There are two more fields you can return in your `results` json that may be rele
 ## Adding icons
 
 Add a 512x512 (or smaller) icon to your bundle, and call it `Icon.png`. Circular icons are preferred.
+
+You can provide a separate icon for users in Yosemite's Dark Mode — call it `Icon-dark.png`.
+
+## Screenshots
+
+Online plugin pages like [this one](http://flashlight.nateparrott.com/plugin/emoji) have screenshots of plugins. Take a screenshot of Spotlight showing your plugin by pressing `Command + Shift + 4` and clicking the Spotlight window, then saving that screenshot inside your plugin as `Screenshot.png`.
 
 ## Internationalizing your plugin
 
