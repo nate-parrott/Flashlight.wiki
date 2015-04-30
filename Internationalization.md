@@ -17,3 +17,16 @@ Different parts of your plugin should be internationalized in different ways:
 **Other files** like HTML can be localized by copying them with names like `myHTML_zh.html`, then getting the _appropriate localized file's path_ by calling `i18n.find_localized_path("myHTML.html")`. Don't create `myHTML_en.html` — just use `myHTML.html` for the English resource.
 
 _A good example of a localized plugin is the [timezone plugin](https://github.com/nate-parrott/Flashlight/tree/master/PluginDirectories/1/timezone.bundle)._
+
+## Plugins that are language-specific
+
+If you've got a plugin that's language-specific, you can add a `preferred_locales` key to your `info.json` file, supplying a list of OS X language codes that your plugin is specific to. For example:
+
+```
+...
+    "description": "Vertaalt woord van Engels naar Nederlands",
+    "examples": ["Vertaal car", "vertaal car naar Nederlands"],
+    "categories": ["Language"],
+    "preferred_locales": ["nl"],
+...
+```
