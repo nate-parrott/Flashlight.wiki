@@ -67,7 +67,7 @@ def results(fields, original_query):
     message = fields['~message']
     return {
         "title": "Say '{0}'".format(message),
-        "run_args": [message] # ignore for now
+        "run_args": [message]  # ignore for now
     }
 ```        
 
@@ -102,7 +102,7 @@ def results(fields, original_query):
     html = "<h1>{0}</h1>".format(message)
     return {
         "title": "Say '{0}'".format(message),
-        "run_args": [message] # ignore for now,
+        "run_args": [message],  # ignore for now,
         "html": html
     }
 ```
