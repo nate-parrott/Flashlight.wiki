@@ -140,7 +140,7 @@ Online plugin pages like [this one](http://flashlight.nateparrott.com/plugin/emo
 
 ## Internationalizing your plugin
 
-See [internationalization](Internationalization.markdown).
+See [internationalization](https://github.com/nate-parrott/Flashlight/wiki/Internationalization).
 
 ## Other tasks
 
