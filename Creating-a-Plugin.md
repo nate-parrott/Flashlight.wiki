@@ -136,7 +136,7 @@ You can provide a separate icon for users in Yosemite's Dark Mode — call it `I
 
 ## Screenshots
 
-Online plugin pages like [this one](http://flashlight.nateparrott.com/plugin/emoji) have screenshots of plugins. Take a screenshot of Spotlight showing your plugin by pressing `Command + Shift + 4` and clicking the Spotlight window, then saving that screenshot inside your plugin as `Screenshot.png`.
+Online plugin pages like [this one](http://flashlight.nateparrott.com/plugin/emoji) have screenshots of plugins. Take a screenshot of Spotlight showing your plugin by pressing `Command + Shift + 4`, pressing space and clicking the Spotlight window, then saving that screenshot inside your plugin as `Screenshot.png`.
 
 ## Internationalizing your plugin
 
